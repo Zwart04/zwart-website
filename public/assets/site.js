@@ -4,6 +4,14 @@
 
   document.getElementById("y").textContent = new Date().getFullYear();
 
+  const banner = document.querySelector(".banner");
+  const motion = document.querySelector(".motion");
+  motion.hidden = false;
+  motion.addEventListener("click", () => {
+    const paused = banner.classList.toggle("paused");
+    motion.setAttribute("aria-label", paused ? "Lanjutkan animasi" : "Jeda animasi");
+  });
+
   /* Tema: ikut sistem, bisa dioverride, tersimpan. */
   const btn = document.getElementById("theme");
   const syncTheme = () => {

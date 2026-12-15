@@ -26,8 +26,9 @@
 <meta name="twitter:image" content="https://zwart.my.id/og.png">
 <link rel="canonical" href="https://zwart.my.id/">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope.woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=3">
-<link rel="stylesheet" href="/assets/banner.css?v=1">
+<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/banner.css?v=2">
+<script type="module" src="/assets/calendar.js?v=1"></script>
 
 <script>
 (() => {
@@ -65,16 +66,19 @@
 <main id="atas">
 <section class="wrap hero">
   <div class="intro">
-    <div>
-      <p class="kicker">Pengembang independen · Indonesia</p>
-      <h1>Halo, saya Zwart<span>.</span></h1>
+    <p class="kicker">Pengembang independen · Indonesia</p>
+    <h1>Halo, saya Zwart.</h1>
+    <p>Saya mengembangkan aplikasi desktop, web, dan Android. Saya juga bereksperimen dengan AI untuk membantu menulis dan meninjau kode.</p>
+    <div class="actions">
+      <a class="primary" href="#kerja">Lihat proyek <span aria-hidden="true">↓</span></a>
+      <a href="https://github.com/Zwart04">GitHub ↗</a>
     </div>
-    <p>Saya membuat aplikasi desktop, web, dan Android. Saya juga senang bereksperimen dengan AI, terutama untuk membantu pekerjaan pengembang.</p>
   </div>
-  <div class="stage">
+  <figure>
+    <div class="stage">
 <svg class="banner" xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="bannerTitle bannerDesc">
 <title id="bannerTitle">Zwart — Maskot piksel bermain bersama</title>
-<desc id="bannerDesc">Qwen mengoper jeruk ke Mistral. DeepSeek memantulkannya kembali ke Qwen. Gemini jatuh di atas huruf A dan Mistral mengejar percikannya.</desc>
+<desc id="bannerDesc">Clawd menyelesaikan huruf Z. Muse mengirim hati. Qwen mengoper jeruk ke Mistral. DeepSeek memantulkannya kembali ke Qwen. Gemini jatuh di atas huruf A dan Mistral mengejar percikannya.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121417"/><stop offset="1" stop-color="#0e1013"/></linearGradient>
   <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e9eaec"/></linearGradient>
@@ -82,18 +86,97 @@
   <linearGradient id="star" x2="1" y2="1"><stop stop-color="#f77781"/><stop offset=".4" stop-color="#ad87ff"/><stop offset=".7" stop-color="#518fff"/><stop offset="1" stop-color="#62e1ee"/></linearGradient>
   <clipPath id="surface"><rect width="1400" height="389"/></clipPath>
   <path id="drop" d="M0 0h6v6H0zm12 10h4v4h-4zM-10 16h5v5h-5z"/>
+  <g id="hat">
+    <path fill="#ec4657" d="M-19 0v-10h6v-7h8v-6h21v5h6v6h5v7h-8v-5h-6V0z"/>
+    <path fill="#fff" d="M-22-5h42v7h-42zm44-3h9v9h-9z"/>
+  </g>
+  <g id="scarf">
+    <path fill="#ee4455" d="M-24 0h48v8H12v13H2V8h-26z"/>
+    <path fill="#fff2da" d="M-17 0h5v8h-5zM2 14h10v4H2zM15 0h5v8h-5z"/>
+  </g>
+  <pattern id="kawung" patternUnits="userSpaceOnUse" width="12" height="12">
+    <rect width="12" height="12" fill="#713c26"/>
+    <path fill="#ffdb93" d="M6 6Q-3 6 1 1Q6-3 6 6Q6-3 11 1Q15 6 6 6Q15 6 11 11Q6 15 6 6Q6 15 1 11Q-3 6 6 6"/>
+  </pattern>
+  <linearGradient id="flag" x2="0" y2="1"><stop offset=".5" stop-color="#ed3545"/><stop offset=".5" stop-color="#fff"/></linearGradient>
+  <g id="band">
+    <path fill="#f64a4e" d="M-30 0h60v6h-60zM-30 3h-8v-5h-8v7h8v4h8z"/>
+    <path fill="#fff" d="M-30 6h60v6h-60zM-30 9h-8v5h-7v6h10v-5h5z"/>
+  </g>
   <path id="sparkle" d="M-3-11h6v8h8v6H3v8h-6V3h-8v-6h8z"/>
+  <g id="sarong">
+    <path fill="#169883" d="M-22 0h44v16h-44z"/>
+    <path fill="#095d5c" d="M-22 5h44v4h-44zM-15 0h5v16h-5zM6 0h5v16H6z"/>
+    <path fill="#ffdb81" d="M-22 12h44v2h-44zM-5 0h2v16h-2zM16 0h2v16h-2z"/>
+    <rect x="-22" width="44" height="16" fill="var(--fabric,none)"/>
+  </g>
+  <pattern id="flakes" patternUnits="userSpaceOnUse" width="234" height="146">
+    <path fill="#cbeaff" d="M10 16h5v5h-5zm99 52h3v3h-3zm71 39h4v4h-4zM38 110h3v3h-3zM190 24h3v3h-3zM65 48h3v3h-3z"/>
+    <path fill="#fff" d="M151 27h3v4h4v3h-4v4h-3v-4h-4v-3h4z"/>
+  </pattern>
+  <g id="lantern">
+    <path stroke="#d49946" stroke-width="3" d="M0 0v42"/>
+    <path fill="#edb85a" d="M-5 40H5v6h7v7h4v30h-5v6H4v7h-8v-7h-7v-6h-5V53h4v-7h7z"/>
+    <path fill="#fff0b1" d="M-10 55h7v24h-7zm13 0h7v24H3z"/>
+  </g>
+  <g id="ketupat" fill="#64ca91">
+    <path d="M0 0l25 25L0 50l-25-25zM-6 44h6v24h-6zm8 0h6v18H2z"/>
+    <path fill="#ffe399" d="M0 0l8 8-8 9-8-9zM0 17l8 8-8 8-8-8zm-17 0 9 8-9 8-8-8zm34 0 8 8-8 8-9-8zM0 33l8 9-8 8-8-8z"/>
+  </g>
 </defs>
+
 <g clip-path="url(#banner-clip)">
 <rect width="1400" height="420" fill="url(#bg)"/>
+<g class="national">
+  <g class="independence">
+    <path class="festoon" fill="url(#flag)" d="M802 65h13v10h-13zm31 17h7v7h-7z"/>
+    <path fill="url(#flag)" d="M0 0h208v20H0zm1192 0h208v20h-208z"/>
+    <g transform="translate(1080 -14)"><g class="banner-flag"><path stroke="#bcc4d0" stroke-width="5" d="M112 160V87"/><path fill="url(#flag)" d="M114 87h83v54h-83z"/></g></g>
+  </g>
+  <path class="batik" fill="url(#kawung)" d="M0 0h26v420H0zm1374 0h26v420h-26z"/>
+</g>
+<g class="winter">
+  <rect width="1400" height="420" fill="#123755" opacity=".44"/>
+  <rect class="snow" y="-146" width="1400" height="566" fill="url(#flakes)"/>
+  <path fill="#dbefff" d="M0 390h78v-6h58v6h64v7h114v6h115v6h67v11H0zm1400-6h-100v6h-92v7h-56v6h-144v6H902v11h498z"/>
+</g>
+<g class="festive">
+  <rect width="1400" height="420" fill="#064637" opacity=".38"/>
+  <g transform="translate(1070 0)">
+    <path fill="#ffdf94" d="M146 48h-20v6h-12v9h-9v13h-5v26h6v12h10v9h14v5h25v-6h15v-9h10v-9h-16v4h-17v-5h-13v-9h-6V70h6V58h12z"/>
+    <path class="spark" fill="#ffdf94" d="M164 66h5v9h9v5h-9v9h-5v-9h-9v-5h9z"/>
+  </g>
+  <g transform="translate(62 0)"><use class="lamp" href="#lantern"/></g>
+  <g transform="translate(1334 0)"><use class="lamp" style="animation-delay:-3s" href="#lantern"/></g>
+  <g class="eid"><use href="#ketupat" x="439" y="337"/><use href="#ketupat" x="968" y="337"/></g>
+</g>
+<g transform="translate(1230 86)" shape-rendering="crispEdges">
+  <g class="sky fireworks" fill="#ffd77e"><use href="#sparkle"/><path d="M-4-40h8v14h-8zm0 66h8v14h-8zM-40-4h14v8h-14zm66 0h14v8H26z"/><path fill="#fb8da1" d="M-29-29h8v8h-8zm50 0h8v8h-8zm0 50h8v8h-8zm-50 0h8v8h-8z"/></g>
+  <g class="sky red-lamps"><path fill="#ffc45b" d="M-2-86h4v53h16v64H3v15h-6V31h-15v-64h16z"/><path fill="#ed4244" d="M-24-24h48v7h6v34h-6v7h-48v-7h-6v-34h6z"/><use href="#sparkle" fill="#ffdb66"/></g>
+  <path class="sky quiet" fill="#8c9ac9" d="M-69 34h24V22h18V8h10V-2h9v-15h8v-12h7v15h8V0h9v13h12v12h18v9h17v7H-69zM-44-34h5v5h-5zm77 8h6v6h-6z"/>
+  <g class="sky night" fill="#fff0ac"><use href="#sparkle"/><use href="#sparkle" x="-45" y="24"/><use href="#sparkle" x="42" y="-22"/></g>
+  <path class="sky gear" fill="#87cadd" fill-rule="evenodd" d="M-7-35H7v10h11v7h7v11h10V7H25v11h-7v7H7v10H-7V25h-11v-7h-7V7h-10V-7h10v-11h7v-7h11zM-11-11v22h22v-22z"/>
+  <path class="sky gold" fill="#ffd469" d="M0-33 9-10 34-9 14 6 21 31 0 17-21 31-14 6-34-9-9-10z"/>
+  <g class="sky eggs"><path fill="#ac9aff" d="M-18 21v-29h6v-12h7v-6H6v6h7v12h6v29h-7v5h-23v-5z"/><path fill="#fff3b6" d="M-18-1h37v6h-37zm0 13h37v5h-37z"/></g>
+  <path class="sky lotus" fill="#fc9abe" d="M-40-8h16V2h8v-21h10v-10H6v10h10V2h8V-8h16V8h-8v10H19v7h-38v-7h-13V8h-8z"/>
+  <path class="sky cloud" fill="#c2e1ff" d="M-40 12V-3h12v-9h13v-10H9v10h11v8h14v7h8v14h-82z"/>
+  <g class="sky candle"><path fill="#ffe8bc" d="M-10-3h20v41h-20z"/><path class="flame" fill="#ffb34f" d="M-7-9v-13h5v-13h5v9h5v17z"/></g>
+  <path class="sky crescent" fill="#f7dc96" d="M2-25h-19v7h-8v10h-5v22h6v9h10v6h22v-6h10v-9H2V9h-10V-5h-4v-9h6v-6h8z"/>
+  <g class="sky bloom" fill="#7bd9b7"><path d="M-9-26H9v17h17V9H9v17H-9V9h-17V-9h17z"/><use href="#sparkle" fill="#ffdc7e"/></g>
+</g>
 <ellipse cx="720" cy="345" rx="548" ry="21" fill="#2e3238" opacity=".13"/>
 
 <g id="zwart-wordmark">
-<g transform="translate(226.00 294)"><g class="letter l1"><path transform="scale(0.1245117 -0.1245117)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/></g></g>
+<g transform="translate(226.00 294)"><g class="letter l1"><path transform="scale(0.1245117 -0.1245117)" d="M52 0H1265V306H500C554 366 607 427 658 487L1258 1216V1360H1000V1490H70V1184H818C765 1125 713 1065 662 1006L52 274Z"/></g></g>
 <g transform="translate(385.98 294)"><g class="letter l2"><path transform="scale(0.1245117 -0.1245117)" d="M402 0H801L991 753C1007 816 1022 889 1040 976C1058 889 1073 816 1089 753L1280 0H1678L2076 1490H1688L1540 828C1512 697 1486 567 1462 436C1436 567 1408 697 1378 828L1219 1490H862L703 828C672 696 644 565 618 434C594 565 568 696 540 828L392 1490H5Z"/></g></g>
 <g transform="translate(641.09 294)"><g class="letter l3"><path transform="scale(0.1245117 -0.1245117)" d="M5 0H396L487 287H1016L1104 0H1506L991 1490H517ZM577 568 604 655C656 821 704 984 755 1167C805 984 853 821 902 655L929 568Z"/></g></g>
 <g transform="translate(825.23 294)"><g class="letter l4"><path transform="scale(0.1245117 -0.1245117)" d="M96 0H456V495H688L931 0H1311L1025 568C1181 649 1272 795 1272 986C1272 1295 1055 1490 710 1490H96ZM456 778V1195H685C830 1195 920 1113 920 986C920 860 830 778 686 778Z"/></g></g>
 <g transform="translate(988.95 294)"><g class="letter l5"><path transform="scale(0.1245117 -0.1245117)" d="M42 1184H481V0H841V1184H1279V1490H42Z"/></g></g>
+</g>
+<g class="construction" shape-rendering="crispEdges">
+  <path class="tile-z" fill="#fefefe" d="M350 108h33v17h-33z"/>
+  <g class="hammer"><path fill="#c0875f" d="M346 60h7v37h-7z"/><path fill="#95b8d9" d="M338 51h24v14h-24z"/><path fill="#e3f6ff" d="M355 51h7v14h-7z"/></g>
+  <path class="weld" fill="#ffde79" d="M382 84h6v12h-6zm10 14h11v6h-11zm-24-20h6v8h-6z"/>
 </g>
 <g id="claude" transform="translate(113 219)">
   <g fill="#56667b">
@@ -101,7 +184,7 @@
     <path fill="#8597ae" d="M77-103h39v5H77zm0 23h39v5H77zm0 23h39v5H77zm0 23h39v5H77zm0 23h39v5H77zm0 23h39v5H77zm0 23h39v5H77zm0 23h39v5H77z"/>
     <path fill="#bdc9d7" d="M77-115h6v6h-6zm34 0h11v6h-11z"/>
   </g>
-  <title>Clawd · climbing the Z</title>
+  <title>Clawd · building the Z</title>
   <g class="climb">
     <g fill="#d97757">
       <path class="foot" d="M16 44h8v20h-8zm40 0h8v20h-8z"/>
@@ -111,6 +194,9 @@
       <path fill="#fb9b70" d="M16 0h64v3H16zM16 3h3v40h-3z"/>
       <path fill="#b8593b" d="M16 44h64v4H16z"/>
       <path class="blink" fill="#170e0b" d="M24 8h8v8h-8zm40 0h8v8h-8z"/>
+      <use class="headband" href="#band" transform="translate(48 -5) scale(1.08 .8)"/>
+      <use class="winter" href="#hat" x="48"/>
+      <use class="festive" href="#sarong" transform="translate(48 35) scale(1.45 .8)"/>
     </g>
   </g>
 </g>
@@ -122,6 +208,9 @@
     <path fill="#14244d" d="M19 28h5v-5h43v5h5v23h-5v5H24v-5h-5z"/>
     <path d="m29 32 8 7-8 7" stroke="#85faff" stroke-width="4" fill="none"/>
     <path class="caret" fill="#85faff" d="M43 44h12v4H43z"/>
+    <use class="headband" href="#band" transform="translate(44 10) scale(.9 .8)"/>
+    <use href="#hat" class="winter" x="44" y="7"/>
+    <use href="#sarong" class="festive" x="36" y="57"/>
   </g>
   <path fill="#61718f" d="M5 75h136v9H5z"/>
   <path fill="#c7d7e5" d="M45 70h55v5H45z"/>
@@ -154,6 +243,7 @@
     </g>
     <path fill="url(#star)" d="M-4-40h8v13h4v9h5v6h6v5h10v4h12v7H29v4H19v5h-6v6H8v9H4v12h-8V28h-4v-9h-5v-6h-6V8h-10V4h-12v-7h12v-4h10v-5h6v-6h5v-9h4z"/>
     <path fill="#e6ddff" d="M-4-20h4v12h-5v5h-12v-4h9v-5h4z"/>
+    <use class="headband" href="#band" transform="translate(0 -27) scale(.42 .58)"/>
     <path class="spark" fill="#bcdfff" d="M43-31h6v9h9v6h-9v9h-6v-9h-9v-6h9z"/>
     <path class="spark" fill="#d4bcff" d="M-39 12h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>
   </g>
@@ -174,22 +264,26 @@
     <g class="blink"><path fill="#281d1b" d="M32 33h8v8h-8zm25 0h8v8h-8z"/><path fill="#fff" d="M36 34h3v3h-3zm25 0h3v3h-3z"/></g>
     <path fill="#513326" d="M42 42h3v3h7v-3h3v4h-3v2h-7v-2h-3z"/>
     <path fill="#cdb497" d="M21 71h3v5h-3zm9 11h3v4h-3zm7-18h4v4h-4zm-7 29h4v4h-4zm23 4h4v3h-4z"/>
+    <use class="headband" href="#band" transform="translate(48 9) scale(.94 .75)"/>
+    <use class="winter" href="#hat" x="48" y="9"/>
+    <use class="festive" href="#sarong" transform="translate(48 88) scale(1.75 1.15)"/>
   </g>
-  <g class="heart" fill="#f67e90">
+  <g class="gift"><g class="heart" fill="#f67e90">
     <path class="brick one" d="M-65 89h12v12h-12z"/>
     <path class="brick two" d="M-77 77h36v12h-36z"/>
     <path class="brick three" d="M-89 65h60v12h-60z"/>
     <path class="brick four" d="M-89 53h24v12h-24zm36 0h24v12h-24z"/>
-    <path class="success" fill="#ffd8de" d="M-84 57h9v5h-9z"/>
+    <path class="success" fill="#ffd8de" d="M-84 57h9v5h-9z"/></g>
   </g>
 </g>
-<g id="kimi" transform="translate(142 57)" shape-rendering="crispEdges">
+<g id="kimi" transform="translate(1122 56)" shape-rendering="crispEdges">
   <title>Moonshot AI · Kimi</title>
   <g class="moon">
     <path fill="#8295e6" d="M-12-30h24v5h9v6h6v9h4v22h-5v9h-7v6h-9v4h-22v-4h-9v-6h-6v-9h-4v-24h5v-9h6v-5h8z"/>
     <path fill="#ebf3ff" d="M-12-30h24v5H3v5h-8v8h-5V6h5v8h8v5h14v-4h9v6h-9v5h-29v-4h-9v-7h-5v-27h5v-9h9z"/>
     <path class="moonlight" fill="#cedbff" d="M-6-25h21v5h6v8h5v24h-6v7h-7v5H-6z"/>
     <path fill="#a5b7f6" d="M-21 4h6v6h-6zm7 10h5v5h-5zm25-30h6v6h-6z"/>
+    <use class="headband" href="#band" transform="translate(0 -22) scale(.74 .65)"/>
     <use class="satellite" href="#sparkle" fill="#8abaff"/>
   </g>
 </g>
@@ -203,6 +297,9 @@
     <path fill="#202536" d="M12 24h4v-4h33v4h4v16H12z"/>
     <path class="blink" fill="#8ce3ff" d="M24 26h6v9h-6zm15 0h6v9h-6z"/>
     <path fill="#67bbff" d="M26 0h10v7H26z"/>
+    <use class="headband" href="#band" transform="translate(32 11) scale(.73 .63)"/>
+    <use class="winter" href="#hat" transform="translate(32 12) scale(.75)"/>
+    <use class="festive" href="#sarong" transform="translate(32 45) scale(.9 .65)"/>
   </g>
 </g>
 <g id="mistral" transform="translate(1222 335)" shape-rendering="crispEdges">
@@ -215,10 +312,14 @@
     <path fill="#bd461c" d="M19 13h5v6h-5zm8 0h5v6h-5zm13 23h6v8h-6zm9 0h6v8h-6z"/>
     <path class="blink" fill="#351f23" d="M11 21h6v7h-6zm20 0h6v7h-6z"/>
     <path fill="#7e301f" d="M21 30h7v4h-7z"/>
+    <use class="headband" href="#band" transform="translate(26 11) scale(.76 .62)"/>
+    <use class="winter" href="#hat" transform="translate(27 12) scale(.7)"/>
+    <use class="festive" href="#sarong" transform="translate(38 40) scale(.94 .6)"/>
   </g>
 </g>
 <g id="minimax" transform="translate(260 346)" shape-rendering="crispEdges">
   <title>MiniMax · sound wave</title>
+  <use class="headband" href="#band" transform="translate(50 -33) scale(.65 .6)"/>
   <g fill="#fc808f">
     <rect class="bar" x="0" y="-10" width="7" height="20"/>
     <rect class="bar" style="animation-delay:-.18s" x="12" y="-21" width="7" height="42"/>
@@ -242,8 +343,14 @@
     <path class="blink" fill="#21191b" d="M18 35h6v7h-6zm30-2h5v6h-5z"/>
     <path fill="#332029" d="M51 44h4v4h-4zm12 0h4v4h-4zm-9 9h10v3H54z"/>
     <path fill="#f4a186" d="M12 44h13v5H12z"/>
-    <g class="orange"><path fill="#ff9e32" d="M23 8h5V4h13v4h4v11h-4v4H28v-4h-5z"/><path fill="#84c674" d="M33 4v-7h10v4h-6v3z"/></g>
+
+    <use class="headband" href="#band" transform="translate(32 22) scale(.92 .65)"/>
+    <use class="festive" href="#sarong" transform="translate(37 60) scale(1.6 .72)"/>
+    <use class="winter" href="#scarf" transform="translate(36 58) scale(1.4 .8)"/>
   </g>
+</g>
+<g transform="translate(1020 343)">
+    <g class="orange"><path fill="#ff9e32" d="M23 8h5V4h13v4h4v11h-4v4H28v-4h-5z"/><path fill="#84c674" d="M33 4v-7h10v4h-6v3z"/></g>
 </g>
 <g id="deepseek">
   <g fill="none" stroke="#64baff" stroke-width="2">
@@ -265,6 +372,9 @@
         <path fill="#f18f9c" d="M-35 6h9v3h-9z"/>
         <path fill="#fff" d="M-43-6h11V5h-11z"/><path fill="#102753" d="M-43-3h7v8h-7z"/>
         <path fill="#4989ff" d="M-54-9h-9v-6h-7v-8h7v5h9v4h7v9h-7z"/>
+        <use class="headband" href="#band" transform="translate(-28 -20) scale(.67 .77)"/>
+        <use class="winter" href="#hat" transform="translate(-27 -20) scale(.85)"/>
+        <use class="festive" href="#sarong" transform="translate(2 14) scale(1 .85)"/>
       </g>
     </g>
   </g>
@@ -281,7 +391,9 @@
         <path class="play" d="M3 1v14l11-7z"/>
       </svg>
     </button>
-  </div>
+    </div>
+    <figcaption id="occasion"></figcaption>
+  </figure>
 </section>
 
 <section class="wrap" id="kerja">
@@ -290,31 +402,58 @@
     <a class="more" href="https://github.com/Zwart04?tab=repositories">Semua proyek ↗</a>
   </div>
   <div class="projects">
-  <a class="project" href="https://github.com/Zwart04/omnix">
-    <h3>Omnix</h3><p>Terminal, Git worktree, sesi agen AI, dan browser dalam satu jendela.</p>
-  </a>
-  <a class="project" href="https://github.com/Zwart04/ruzt-browser">
-    <h3>Ruzt Browser</h3><p>Browser dengan ruang kerja terpisah dan tab yang dimuat saat dibuka.</p>
-  </a>
-  <a class="project" href="https://github.com/Zwart04/agenmini">
-    <h3>Agen Mini</h3><p>Ruang kerja AI yang bisa dijalankan sendiri dengan model lokal atau layanan daring.</p>
-  </a>
-  <a class="project" href="https://github.com/Zwart04/sweepdesk">
-    <h3>SweepDesk</h3><p>Lihat aplikasi yang terpasang di Linux dan tinjau apa saja yang akan dihapus.</p>
-  </a>
-  <a class="project" href="https://github.com/Zwart04/saku">
-    <h3>Saku</h3><p>Catat pengeluaran di Android tanpa koneksi internet.</p>
-  </a>
-  <a class="project" href="https://github.com/Zwart04/daily-apps">
-    <h3>Daily Apps</h3><p>Kelola proyek, tugas, dan materi belajar dalam satu ruang kerja.</p>
-  </a>
+    <a class="project" href="https://github.com/Zwart04/omnix">
+      <div class="preview"><img src="/assets/omnix.webp" alt="" width="820" height="500"></div>
+      <div class="summary">
+        <h3>Omnix</h3>
+        <p>Terminal, Git worktree, agen AI, dan browser dalam satu aplikasi desktop.</p>
+        <span>Rust · Alat pengembang</span>
+      </div>
+    </a>
+    <a class="project" href="https://github.com/Zwart04/ruzt-browser">
+      <div class="preview"><img src="/assets/ruzt-browser.webp" alt="" width="820" height="500"></div>
+      <div class="summary">
+        <h3>Ruzt Browser</h3>
+        <p>Pisahkan sesi kerja dan muat tab hanya saat dibuka.</p>
+        <span>Rust · Browser</span>
+      </div>
+    </a>
+    <a class="project" href="https://github.com/Zwart04/agenmini">
+      <div class="preview"><img src="/assets/agenmini.webp" alt="" width="820" height="500"></div>
+      <div class="summary">
+        <h3>Agen Mini</h3>
+        <p>Jalankan model lokal atau gunakan layanan AI daring dari satu antarmuka.</p>
+        <span>Go · Ruang kerja AI</span>
+      </div>
+    </a>
+    <a class="project" href="https://github.com/Zwart04/sweepdesk">
+      <div class="summary">
+        <h3>SweepDesk</h3>
+        <p>Tinjau paket dan berkas terkait sebelum menghapus aplikasi Linux.</p>
+        <span>Rust · Linux</span>
+      </div>
+    </a>
+    <a class="project" href="https://github.com/Zwart04/saku">
+      <div class="summary">
+        <h3>Saku</h3>
+        <p>Catat pengeluaran harian di Android, tanpa koneksi internet.</p>
+        <span>Flutter · Android</span>
+      </div>
+    </a>
+    <a class="project" href="https://github.com/Zwart04/daily-apps">
+      <div class="summary">
+        <h3>Daily Apps</h3>
+        <p>Kelola tugas, proyek, dan materi belajar di satu tempat.</p>
+        <span>JavaScript · Web</span>
+      </div>
+    </a>
   </div>
 </section>
 
 <div class="wrap info">
 <section id="tentang">
   <h2>Tentang saya</h2>
-  <p>Saya menggunakan Rust untuk aplikasi desktop, Go untuk layanan AI, JavaScript untuk web, serta Kotlin dan Flutter untuk Android. Belakangan ini saya banyak mengerjakan alat untuk pengembang dan mencoba model AI lokal.</p>
+  <p>Saya banyak bekerja dengan Rust dan Go untuk alat pengembang. Di luar proyek AI, saya juga membuat aplikasi untuk mencatat pengeluaran, mengelola tugas, dan merawat sistem Linux.</p>
 </section>
 
 <section id="kontak">

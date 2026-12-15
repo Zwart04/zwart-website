@@ -1,6 +1,12 @@
 (() => {
   "use strict";
   const root = document.documentElement;
+  const motion = document.getElementById('motion');
+  motion.hidden = false;
+  motion.addEventListener('click', () => {
+    const paused = root.classList.toggle('paused');
+    motion.setAttribute('aria-label', paused ? 'Lanjutkan animasi' : 'Jeda animasi');
+  });
 
   document.getElementById("y").textContent = new Date().getFullYear();
 

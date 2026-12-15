@@ -1,0 +1,57 @@
+.trail,.splash{opacity:0}
+@media(prefers-reduced-motion:reduce){#motion{display:none}}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .intro,.portrait{animation:arrive .65s ease-out backwards}
+  .portrait{animation-delay:.12s}
+  @keyframes arrive{from{opacity:0;transform:translateY(18px)}}
+  .project,.primary,.links a,.preview img,.portrait img{transition:transform .32s ease,box-shadow .32s ease,border-color .32s ease}
+  .project:is(:hover,:focus-visible){transform:translateY(-5px);box-shadow:0 12px 30px #15224210}
+  .project:is(:hover,:focus-visible) img{transform:translateY(-6px) scale(1.025)}
+  .primary:hover,.links a:hover{transform:translateY(-3px)}
+  .portrait:hover img{transform:rotate(-3deg) scale(1.04)}
+  .orbit{animation:tilt 12s ease-in-out infinite}
+  @keyframes tilt{50%{transform:rotate(15deg)}}
+  .moon{animation:drift 12s ease-in-out infinite}
+  @keyframes drift{0%,100%{transform:translate(24px,-8px)}30%{transform:translate(-14px,-49px)}70%{transform:translate(42px,43px)}}
+  .moonlight{animation:phase 12s steps(7) infinite}
+  @keyframes phase{50%{transform:scaleX(.16)}}
+  .flight{animation:shoot 9s ease-in-out infinite}
+  @keyframes shoot{0%,100%{transform:none}23%{transform:translate(30px,160px) scale(.66)}36%{transform:translate(30px,177px) scale(0)}37%{transform:translate(315px,-181px) scale(0)}45%{transform:translate(178px,-119px) scale(.65)}57%{transform:translate(-8px,-28px)}72%{transform:translate(-15px,18px) scale(.76)}}
+  .trail{animation:streak 9s linear infinite;transform:rotate(-18deg)}
+  @keyframes streak{39%,56%{opacity:0}43%,50%{opacity:1}}
+  .shine,.spark{animation:twinkle 3s steps(6) infinite}
+  @keyframes twinkle{50%{opacity:.18}}
+  .blink{animation:blink 4s steps(1) infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes blink{93%{transform:scaleY(.12)}96%{transform:none}}
+  .climb{animation:serve 6s steps(6) infinite}
+  @keyframes serve{0%,12%,91%,100%{transform:none}17%{transform:translate(4px,-11px)}24%,67%{transform:translate(20px,0)}82%{transform:translate(4px,-7px)}}
+  .reach.other{animation:throw 6s steps(4) infinite}
+  @keyframes throw{0%,10%,24%,76%,94%,100%{transform:none}16%,82%{transform:translateY(-16px)}}
+  .ball{animation:pass 6s linear infinite;transform-origin:111px 107px}
+  @keyframes pass{
+    0%,12%,90%,100%{transform:none}
+    17%{transform:translate(12px,-25px) rotate(20deg)}
+    25%{transform:translate(64px,-71px) rotate(90deg)}
+    33%{transform:translate(125px,-88px) rotate(165deg)}
+    40%{transform:translate(180px,-75px) rotate(236deg)}
+    48%{transform:translate(216px,-38px) rotate(300deg)}
+    54%{transform:translate(170px,-57px) rotate(233deg)}
+    61%{transform:translate(122px,-43px) rotate(164deg)}
+    69%{transform:translate(72px,39px) rotate(96deg)}
+    75%{transform:translate(46px,-7px) rotate(65deg)}
+    82%{transform:translate(10px,-22px) rotate(12deg)}
+  }
+  .cat{animation:jump 6s steps(10) infinite}
+  @keyframes jump{0%,36%,59%,100%{transform:none}43%{transform:translate(-8px,6px)}48%{transform:translate(-24px,-23px)}55%{transform:translate(-18px,0)}}
+  .tail{animation:wag 1.8s steps(5) infinite;transform-origin:58px 44px}
+  @keyframes wag{50%{transform:rotate(34deg)}}
+  .whale{animation:breach 5.5s ease-in-out infinite}
+  @keyframes breach{0%,100%{transform:translate(53px,8px)}17%{transform:translate(67px,17px) scale(.84)}39%{transform:translate(0,-64px) rotate(14deg)}61%{transform:translate(-78px,8px) rotate(-24deg)}72%{transform:translate(-42px,13px) scale(.88)}}
+  .splash{animation:spray 5.5s steps(8) infinite}
+  @keyframes spray{17%,59%{opacity:0;transform:translateY(24px)}21%,63%{opacity:1}33%,78%{opacity:0;transform:translateY(-20px)}}
+  .fin{animation:flick 1s ease-in-out infinite alternate;transform-origin:35px 0}
+  @keyframes flick{to{transform:rotate(20deg)}}
+  .paused *{animation-play-state:paused!important;transition:none!important}
+  html.paused{scroll-behavior:auto}
+}

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zwart — pengembang independen</title>
 <meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/svg+xml" href="/logo.svg">
-<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
-<link rel="apple-touch-icon" href="/favicon-180.png">
-<meta name="theme-color" content="#fff" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=2">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/logo.svg?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png?v=2">
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Portofolio Zwart, pengembang independen dari Indonesia dengan minat khusus pada AI. Proyek web, Android, dan desktop.">
 <meta property="og:type" content="website">
@@ -26,7 +26,8 @@
 <meta name="twitter:image" content="https://zwart.my.id/og.png">
 <link rel="canonical" href="https://zwart.my.id/">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope.woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/motion.css?v=1">
 
 <script>
 (() => {
@@ -45,11 +46,14 @@
 
 <header id="hdr">
   <div class="wrap toolbar">
-    <a class="brand" href="#">Zwart<span>.</span></a>
+    <a class="brand" href="#"><img src="/logo.svg?v=2" width="34" height="34" alt="">Zwart</a>
     <nav aria-label="Navigasi utama">
-      <a href="#kerja">Proyek</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+      <a href="#tentang">Tentang</a><a href="#kerja">Proyek</a><a href="#kontak">Kontak</a>
     </nav>
     <div class="bar-right">
+      <button id="motion" type="button" aria-label="Jeda animasi" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 4v16l13-8z"/></svg>
+      </button>
       <button class="theme" id="theme" type="button" aria-label="Ganti tema">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
@@ -59,21 +63,69 @@
 </header>
 
 <main id="atas">
-<section class="wrap hero">
+<section class="wrap hero" id="tentang">
   <div class="intro">
-    <h1>Halo, saya Zwart.</h1>
-    <p>Pengembang independen dari Indonesia. Saya membuat aplikasi desktop, web, dan Android, serta bereksperimen dengan AI.</p>
-    <a class="github" href="https://github.com/Zwart04">GitHub ↗</a>
+    <p class="eyebrow">Pengembang independen <span>·</span> Indonesia</p>
+    <h1>Halo, saya<br><em>Zwart.</em></h1>
+    <p>Saya membuat aplikasi desktop, web, dan Android. Saya juga senang mencoba model AI lokal dan membangun alat untuk pengembang.</p>
+    <div class="actions">
+      <a class="primary" href="#kerja">Lihat proyek <span aria-hidden="true">↓</span></a>
+      <a href="https://github.com/Zwart04">GitHub ↗</a>
+    </div>
   </div>
   <figure class="portrait">
-    <div class="art">
-      <img src="/mascots/bust.webp" width="640" height="800" alt="Ilustrasi Zwart memegang ponsel">
-    </div>
+    <div class="orbit" aria-hidden="true"></div>
+    <img src="/mascots/bust.webp" width="640" height="800" alt="Ilustrasi Zwart memegang ponsel">
+    <svg class="pixel sky" viewBox="0 0 440 400" aria-hidden="true">
+      <defs>  <linearGradient id="star" x2="1" y2="1"><stop stop-color="#f77781"/><stop offset=".4" stop-color="#ad87ff"/><stop offset=".7" stop-color="#518fff"/><stop offset="1" stop-color="#62e1ee"/></linearGradient></defs>
+      <g transform="translate(372 76) scale(.85)"><g class="moon">
+    <path fill="#8295e6" d="M-12-30h24v5h9v6h6v9h4v22h-5v9h-7v6h-9v4h-22v-4h-9v-6h-6v-9h-4v-24h5v-9h6v-5h8z" />
+    <path fill="#ebf3ff" d="M-12-30h24v5H3v5h-8v8h-5V6h5v8h8v5h14v-4h9v6h-9v5h-29v-4h-9v-7h-5v-27h5v-9h9z" />
+    <path class="moonlight" fill="#cedbff" d="M-6-25h21v5h6v8h5v24h-6v7h-7v5H-6z" />
+    <path fill="#a5b7f6" d="M-21 4h6v6h-6zm7 10h5v5h-5zm25-30h6v6h-6z" />
+  </g></g>
+      <g transform="translate(62 136) scale(.78)"><g class="flight">
+    <g class="trail">
+      <path fill="#7453ca" d="M15-6h33v-5h34v-5h33v-5h36v5h-21v5H96v5H62v5H15z" />
+      <path fill="#a7dcff" d="M16-3h32v-5h29v5H54v5H16zM85-23h19v4H85zm49-7h9v4h-9z" />
+      <path fill="#b99bff" d="M30 9h21V5h33v4H59v4H30zm73-10h14v4h-14z" />
+    </g>
+    <path fill="url(#star)" d="M-4-40h8v13h4v9h5v6h6v5h10v4h12v7H29v4H19v5h-6v6H8v9H4v12h-8V28h-4v-9h-5v-6h-6V8h-10V4h-12v-7h12v-4h10v-5h6v-6h5v-9h4z" />
+    <path fill="#e6ddff" d="M-4-20h4v12h-5v5h-12v-4h9v-5h4z" />
+    <path class="spark" fill="#bcdfff" d="M43-31h6v9h9v6h-9v9h-6v-9h-9v-6h9z" />
+    <path class="spark" fill="#d4bcff" d="M-39 12h5v7h7v5h-7v7h-5v-7h-7v-5h7z" />
+  </g></g>
+      <path class="shine" fill="currentColor" d="M84 44h4v9h9v4h-9v9h-4v-9h-9v-4h9zM398 252h4v8h8v4h-8v8h-4v-8h-8v-4h8z"/>
+    </svg>
     <figcaption id="occasion" class="sr-only" hidden></figcaption>
   </figure>
 </section>
 
 <section class="wrap" id="kerja">
+  <div class="playground" aria-hidden="true">
+    <svg class="pixel rally" viewBox="0 0 420 160">
+      <g transform="translate(10 96)"><g class="climb">
+    <g fill="#d97757">
+      <path class="foot" d="M16 44h8v20h-8zm40 0h8v20h-8z" />
+      <path class="foot other" d="M32 44h8v20h-8zm40 0h8v20h-8z" />
+      <path class="reach" d="M0 16h19v16H0z" /><path class="reach other" d="M77 16h19v16H77z" />
+      <path d="M16 0h64v48H16z" />
+      <path fill="#fb9b70" d="M16 0h64v3H16zM16 3h3v40h-3z" />
+      <path fill="#b8593b" d="M16 44h64v4H16z" />
+      <path class="blink" fill="#170e0b" d="M24 8h8v8h-8zm40 0h8v8h-8z" />
+    </g>
+  </g></g>
+      <g transform="translate(326 104)"><g class="cat">
+    <path class="tail" fill="#f98630" d="M51 46h18V22h7v-7h9v16h-6v21H51z" />
+    <path fill="#ff8b32" d="M3 0h8v6h6v6h18V6h6V0h8v34h9v10h6v12H48v-6H30v6H8V45h6v-8H3z" />
+    <path fill="#ffd16a" d="M4 0h6v6H4zm38 0h6v6h-6zM15 29h23v10H15zM9 51h10v5H9z" />
+    <path fill="#bd461c" d="M19 13h5v6h-5zm8 0h5v6h-5zm13 23h6v8h-6zm9 0h6v8h-6z" />
+    <path class="blink" fill="#351f23" d="M11 21h6v7h-6zm20 0h6v7h-6z" />
+    <path fill="#7e301f" d="M21 30h7v4h-7z" />
+  </g></g>
+      <g class="ball"><path fill="#ee8640" d="M98 99h6v-5h15v5h5v16h-5v5h-15v-5h-6z"/><path fill="#fff3b7" d="M103 101h5v5h-5z"/><path fill="#468865" d="M110 94v-6h5v-5h9v6h-7v5z"/></g>
+    </svg>
+  </div>
   <div class="heading">
     <h2>Proyek pilihan</h2>
     <a class="more" href="https://github.com/Zwart04?tab=repositories">Semua repositori ↗</a>
@@ -127,23 +179,37 @@
   </div>
 </section>
 
-<div class="wrap info">
-<section id="tentang">
-  <h2>Tentang saya</h2>
-  <p>Saya menggunakan Rust dan Go untuk membuat alat pengembang. Belakangan ini saya tertarik pada cara menjalankan model AI di perangkat sendiri.</p>
+<section class="wrap contact" id="kontak">
+  <div>
+    <p class="eyebrow">Kontak</p>
+    <h2>Mari <em>berkenalan.</em></h2>
+    <p>Untuk kerja sama atau pertanyaan, hubungi saya lewat Instagram atau Threads.</p>
+  </div>
+  <div class="social">
+    <svg class="pixel ocean" viewBox="0 0 310 164" aria-hidden="true">
+      <g transform="translate(158 110) scale(.85)"><g class="whale" fill="#427fff">
+        <path class="fin" d="M38 0v-13H28v-13h14v5h7v5h6v-7h8v-5h14v12h-7v6H59V1z" />
+        <path d="M-62-9h7v-7h12v-6h31v6H0v6h8v6h8v5h14v-5h9v-8h14V5h-7v8h-9v7H25v6H11v5h-38v-5h-14v-6h-9v-8h-7V3h-5z" />
+        <path fill="#e0f4ff" d="M-57 2h12v6h12v5h14v5H1v4h16v4h-6v5h-38v-5h-14v-6h-9v-8h-7z" />
+        <path fill="#2864dd" d="M-8 8H3v6h10v6h11v6H6v-4h-8v-6h-6z" />
+        <path fill="#8ebdff" d="M-43-16h29v5h-29z" />
+        <path fill="#9ccfff" d="M-53-12h6v4h-6zm37 6h7v4h-7zM4 1h5v4H4z" />
+        <path fill="#2454c7" d="M21 19h12v-5h9v-4h5v7h-9v6H21zM-57-3h6v4h-6z" />
+        <path fill="#f18f9c" d="M-35 6h9v3h-9z" />
+        <path fill="#fff" d="M-43-6h11V5h-11z" /><path fill="#102753" d="M-43-3h7v8h-7z" />
+        <path fill="#4989ff" d="M-54-9h-9v-6h-7v-8h7v5h9v4h7v9h-7z" />
+      </g></g>
+      <path class="splash" fill="#539de7" d="M30 102h8v8h-8zm18 12h6v6h-6zm26-14h7v7h-7zm144-3h8v8h-8zm28 14h6v6h-6zm22-12h7v7h-7z"/>
+      <path class="waves" stroke="currentColor" stroke-width="3" d="M0 139H310M44 151h74m56 0h86"/>
+    </svg>
+    <div class="links">
+      <a href="https://www.instagram.com/mm.fkrii/">Instagram ↗</a>
+      <a href="https://www.threads.com/@mm.fkrii">Threads ↗</a>
+      <a href="https://www.tiktok.com/@f.zwart">TikTok ↗</a>
+      <a href="https://tako.id/Zwart04/gift">Dukung di Tako ↗</a>
+    </div>
+  </div>
 </section>
-
-<section id="kontak">
-    <h2>Kontak</h2>
-    <p>Untuk kerja sama, kirim pesan lewat Instagram atau Threads.</p>
-      <div class="links">
-        <a href="https://www.instagram.com/mm.fkrii/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.threads.com/@mm.fkrii" target="_blank" rel="noopener noreferrer">Threads</a>
-        <a href="https://www.tiktok.com/@f.zwart" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="https://tako.id/Zwart04/gift" target="_blank" rel="noopener noreferrer">Dukung di Tako</a>
-      </div>
-</section>
-</div>
 </main>
 
 <footer class="wrap">
@@ -151,6 +217,6 @@
   <a href="#">Kembali ke atas ↑</a>
 </footer>
 
-<script src="/assets/site.js?v=4" defer></script>
+<script src="/assets/site.js?v=5" defer></script>
 </body>
 </html>

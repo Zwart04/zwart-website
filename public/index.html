@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
 <link rel="apple-touch-icon" href="/favicon-180.png">
-<meta name="theme-color" content="#f8f9fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#fff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Portofolio Zwart, pengembang independen dari Indonesia dengan minat khusus pada AI. Proyek web, Android, dan desktop.">
 <meta property="og:type" content="website">
@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://zwart.my.id/og.png">
 <link rel="canonical" href="https://zwart.my.id/">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope.woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 
 <script>
 (() => {
@@ -45,10 +45,7 @@
 
 <header id="hdr">
   <div class="wrap toolbar">
-    <a class="brand" href="#">
-      <img class="avatar" src="/mascots/portrait.webp" width="34" height="34" alt="Foto Zwart">
-      <span>Zwart</span>
-    </a>
+    <a class="brand" href="#">Zwart<span>.</span></a>
     <nav aria-label="Navigasi utama">
       <a href="#kerja">Proyek</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
     </nav>
@@ -64,72 +61,67 @@
 <main id="atas">
 <section class="wrap hero">
   <div class="intro">
-    <p class="kicker">Pengembang independen · Indonesia</p>
-    <h1>Halo, saya <em>Zwart.</em></h1>
-    <p>Saya membuat aplikasi desktop, web, dan Android. Saya juga tertarik pada AI, terutama untuk membantu menulis dan meninjau kode.</p>
-    <div class="actions">
-      <a class="primary" href="#kerja">Lihat proyek <span aria-hidden="true">↓</span></a>
-      <a href="https://github.com/Zwart04">GitHub ↗</a>
-    </div>
+    <h1>Halo, saya Zwart.</h1>
+    <p>Pengembang independen dari Indonesia. Saya membuat aplikasi desktop, web, dan Android, serta bereksperimen dengan AI.</p>
+    <a class="github" href="https://github.com/Zwart04">GitHub ↗</a>
   </div>
   <figure class="portrait">
     <div class="art">
       <img src="/mascots/bust.webp" width="640" height="800" alt="Ilustrasi Zwart memegang ponsel">
-      <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0"/></svg>
     </div>
-    <figcaption id="occasion" hidden></figcaption>
+    <figcaption id="occasion" class="sr-only" hidden></figcaption>
   </figure>
 </section>
 
 <section class="wrap" id="kerja">
   <div class="heading">
     <h2>Proyek pilihan</h2>
-    <a class="more" href="https://github.com/Zwart04?tab=repositories">Semua proyek ↗</a>
+    <a class="more" href="https://github.com/Zwart04?tab=repositories">Semua repositori ↗</a>
   </div>
   <div class="projects">
     <a class="project" href="https://github.com/Zwart04/omnix">
       <div class="preview"><img src="/assets/omnix.webp" alt="" width="820" height="500"></div>
       <div class="summary">
         <h3>Omnix</h3>
-        <p>Terminal, Git worktree, agen AI, dan browser dalam satu aplikasi desktop.</p>
-        <span>Rust · Alat pengembang</span>
+        <p>Terminal, Git worktree, dan agen AI dalam satu aplikasi.</p>
+        <span>Rust</span>
       </div>
     </a>
     <a class="project" href="https://github.com/Zwart04/ruzt-browser">
       <div class="preview"><img src="/assets/ruzt-browser.webp" alt="" width="820" height="500"></div>
       <div class="summary">
         <h3>Ruzt Browser</h3>
-        <p>Pisahkan sesi kerja dan muat tab hanya saat dibuka.</p>
-        <span>Rust · Browser</span>
+        <p>Browser dengan ruang kerja terpisah dan tab yang dimuat sesuai kebutuhan.</p>
+        <span>Rust</span>
       </div>
     </a>
     <a class="project" href="https://github.com/Zwart04/agenmini">
       <div class="preview"><img src="/assets/agenmini.webp" alt="" width="820" height="500"></div>
       <div class="summary">
         <h3>Agen Mini</h3>
-        <p>Jalankan model lokal atau gunakan layanan AI daring dari satu antarmuka.</p>
-        <span>Go · Ruang kerja AI</span>
+        <p>Satu antarmuka untuk model AI lokal dan layanan daring.</p>
+        <span>Go</span>
       </div>
     </a>
     <a class="project" href="https://github.com/Zwart04/sweepdesk">
       <div class="summary">
         <h3>SweepDesk</h3>
         <p>Tinjau paket dan berkas terkait sebelum menghapus aplikasi Linux.</p>
-        <span>Rust · Linux</span>
+        <span>Rust</span>
       </div>
     </a>
     <a class="project" href="https://github.com/Zwart04/saku">
       <div class="summary">
         <h3>Saku</h3>
-        <p>Catat pengeluaran harian di Android, tanpa koneksi internet.</p>
-        <span>Flutter · Android</span>
+        <p>Catat pengeluaran di Android tanpa koneksi internet.</p>
+        <span>Flutter</span>
       </div>
     </a>
     <a class="project" href="https://github.com/Zwart04/daily-apps">
       <div class="summary">
         <h3>Daily Apps</h3>
         <p>Kelola tugas, proyek, dan materi belajar di satu tempat.</p>
-        <span>JavaScript · Web</span>
+        <span>JavaScript</span>
       </div>
     </a>
   </div>
@@ -138,18 +130,17 @@
 <div class="wrap info">
 <section id="tentang">
   <h2>Tentang saya</h2>
-  <p>Saya banyak bekerja dengan Rust dan Go untuk alat pengembang. Di luar proyek AI, saya juga membuat aplikasi untuk mencatat pengeluaran, mengelola tugas, dan merawat sistem Linux.</p>
+  <p>Saya menggunakan Rust dan Go untuk membuat alat pengembang. Belakangan ini saya tertarik pada cara menjalankan model AI di perangkat sendiri.</p>
 </section>
 
 <section id="kontak">
     <h2>Kontak</h2>
     <p>Untuk kerja sama, kirim pesan lewat Instagram atau Threads.</p>
       <div class="links">
-        <a href="https://www.instagram.com/mm.fkrii/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
-        <a href="https://www.threads.com/@mm.fkrii" target="_blank" rel="noopener noreferrer">Threads <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/Zwart04" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://www.tiktok.com/@f.zwart" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span></a>
-        <a href="https://tako.id/Zwart04/gift" target="_blank" rel="noopener noreferrer">Dukung di Tako <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/mm.fkrii/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.threads.com/@mm.fkrii" target="_blank" rel="noopener noreferrer">Threads</a>
+        <a href="https://www.tiktok.com/@f.zwart" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://tako.id/Zwart04/gift" target="_blank" rel="noopener noreferrer">Dukung di Tako</a>
       </div>
 </section>
 </div>

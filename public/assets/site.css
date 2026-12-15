@@ -35,7 +35,8 @@ h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.045em;margin-bottom:16px}
 .project::after{content:'↗';font-size:1.4rem}
 h3{font-size:1.35rem;letter-spacing:-.03em}
 .project p{font-size:1rem}
-.links a:hover{text-decoration:underline}
+.more{display:inline-block;margin-top:12px;color:var(--accent);font-weight:600}
+.links a:hover,.more:hover{text-decoration:underline}
 @media(max-width:700px){
   .hero-grid{display:block;position:relative}
   .bust{position:absolute;top:32px;right:0;width:66px}
